@@ -9,7 +9,7 @@
 
 ## My role
 
-Led data collection and cleaning (FactSet, SEC EDGAR, IFRS annual reports), built the Power Query and Power BI models, ran the statistical analysis, and wrote most of the research paper. Group project with Yasharah [Last name] and Marissa [Last name], who proposed the research idea.
+Led data collection and cleaning (FactSet, SEC EDGAR, IFRS annual reports), built the Power Query and Power BI models, ran the statistical analysis, and wrote most of the research paper. Group project with Yasharah  and Marissa, who proposed the research idea.
 
 ---
 
