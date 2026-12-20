@@ -18,16 +18,16 @@ Led data collection and cleaning (FactSet, SEC EDGAR, IFRS annual reports), buil
 
 | Folder | File | What it shows |
 |---|---|---|
-| [paper](paper) | [Term Project_Research Paper.pdf](paper/Term Project_Research Paper.pdf) | Full research paper: motivation, methods, results, limitations |
+| [paper](paper) | [Term Project_Research Paper.pdf](paper/Term%20Project_Research%20Paper.pdf) | Full research paper: motivation, methods, results, limitations |
 | [presentation](presentation) | [Earnings_Quality_Presentation.pdf](presentation/Earnings_Quality_Presentation.pdf) | 8-minute class presentation |
-| [dashboard](dashboard) | [dashboard_overview.png](dashboard/images/dashboard_overview.png) | Power BI dashboard |
+| [dashboards](dashboards) | [dashboard_overview.png](dashboards/images/dashboard_overview.png) | Power BI dashboard |
 | [methodology](methodology) | [Data_Collection_and_Cleaning_Excel.pdf](methodology/Data_Collection_and_Cleaning_Excel.pdf) | Data collection and cleaning steps in Excel |
 | | [Data_Collection_and_Cleaning_PowerBI.pdf](methodology/Data_Collection_and_Cleaning_PowerBI.pdf) | Power Query transformation steps in Power BI |
 | | [Data_Dictionary.pdf](methodology/Data_Dictionary.pdf) | Variable definitions and sources |
 
 ## Dashboard
 
-![Power BI dashboard](dashboard/images/dashboard_overview.png)
+![Power BI dashboard](dashboards/images/dashboard_overview.png)
 
 ---
 
@@ -110,4 +110,4 @@ Variable definitions are in the [data dictionary](methodology/Data_Dictionary.pd
 - Sloan, R. G. (1996). Do stock prices fully reflect information in accruals and cash flows about future earnings? *The Accounting Review, 71*(3), 289–315.
 - Thomas, J. K., & Zhang, H. (2002). Inventory changes and future returns. *Review of Accounting Studies, 7*(2–3), 163–187.
 
-Full references are in the [research paper](paper/Research_Paper.pdf).
+Full references are in the [research paper](paper/Term%20Project_Research%20Paper.pdf).
