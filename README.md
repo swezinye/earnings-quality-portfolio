@@ -18,7 +18,7 @@ Led data collection and cleaning (FactSet, SEC EDGAR, IFRS annual reports), buil
 
 | Folder | File | What it shows |
 |---|---|---|
-| [paper](paper) | [Research_Paper.pdf](paper/Term Project_Research Paper.pdf) | Full research paper: motivation, methods, results, limitations |
+| [paper](paper) | [Term Project_Research Paper.pdf](paper/Term Project_Research Paper.pdf) | Full research paper: motivation, methods, results, limitations |
 | [presentation](presentation) | [Earnings_Quality_Presentation.pdf](presentation/Earnings_Quality_Presentation.pdf) | 8-minute class presentation |
 | [dashboard](dashboard) | [dashboard_overview.png](dashboard/images/dashboard_overview.png) | Power BI dashboard |
 | [methodology](methodology) | [Data_Collection_and_Cleaning_Excel.pdf](methodology/Data_Collection_and_Cleaning_Excel.pdf) | Data collection and cleaning steps in Excel |
